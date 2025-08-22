@@ -2,73 +2,6 @@
 
 A modern portfolio website built with Next.js frontend and Laravel API backend, featuring a comprehensive admin panel for managing contact messages.
 
-## 🚀 Features
-
-### Frontend (Next.js)
-- **Modern UI/UX**: Beautiful, responsive design with dark/light theme support
-- **Multi-language Support**: Internationalization with Arabic, English, and French
-- **Interactive Components**: Smooth animations and transitions
-- **Contact Form**: Integrated contact form with validation
-- **Admin Panel**: Secure admin interface for message management
-- **Real-time Updates**: Live statistics and message management
-- **Search & Filter**: Advanced search and filtering capabilities
-
-### Backend (Laravel API)
-- **RESTful API**: Clean, well-structured API endpoints
-- **Contact Management**: Full CRUD operations for contact messages
-- **Statistics**: Real-time message statistics and analytics
-- **Security**: Input validation, CORS protection, and authentication ready
-- **Database**: MySQL/PostgreSQL support with migrations
-- **Pagination**: Efficient data pagination for large datasets
-
-## 📁 Project Structure
-
-```
-portfolio-website/
-├── app/                          # Next.js app directory
-│   ├── admin/                    # Admin panel pages
-│   ├── api/                      # Next.js API routes
-│   └── globals.css              # Global styles
-├── components/                   # React components
-│   ├── ui/                      # Reusable UI components
-│   └── ...                      # Feature components
-├── lib/                         # Utilities and services
-├── laravel-api/                 # Laravel backend
-│   ├── app/
-│   │   ├── Http/Controllers/    # API controllers
-│   │   └── Models/              # Eloquent models
-│   ├── database/migrations/     # Database migrations
-│   ├── routes/api.php           # API routes
-│   └── config/cors.php          # CORS configuration
-└── public/                      # Static assets
-```
-
-## 🛠️ Technology Stack
-
-### Frontend
-- **Next.js 14** - React framework with App Router
-- **TypeScript** - Type-safe JavaScript
-- **Tailwind CSS** - Utility-first CSS framework
-- **Shadcn/ui** - Modern UI components
-- **Lucide React** - Beautiful icons
-- **Framer Motion** - Animation library
-
-### Backend
-- **Laravel 10** - PHP framework
-- **MySQL/PostgreSQL** - Database
-- **Eloquent ORM** - Database abstraction
-- **Laravel Sanctum** - API authentication
-- **Carbon** - Date/time manipulation
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-- Node.js 18+ and npm/pnpm
-- PHP 8.1+ and Composer
-- MySQL/PostgreSQL database
-- Git
-
 ### Frontend Setup
 
 1. **Install dependencies:**
@@ -172,38 +105,6 @@ Navigate to `/admin` to access the admin panel.
 
 ### Demo Mode
 The admin panel includes a demo mode that works without the Laravel backend, using localStorage for data persistence.
-
-## 🎨 Customization
-
-### Styling
-- Modify `tailwind.config.ts` for theme customization
-- Update `app/globals.css` for global styles
-- Customize components in `components/ui/`
-
-### Content
-- Update project data in `lib/project-data.ts`
-- Modify translations in `lib/translations.ts`
-- Add new sections in `components/`
-
-### API Integration
-- Update API endpoints in `lib/api-service.ts`
-- Modify CORS settings in `laravel-api/config/cors.php`
-- Add new API routes in `laravel-api/routes/api.php`
-
-## 🚀 Deployment
-
-### Frontend (Vercel/Netlify)
-1. Connect your repository to Vercel or Netlify
-2. Set environment variables:
-   - `NEXT_PUBLIC_API_URL` - Your production API URL
-3. Deploy automatically on push
-
-### Backend (Shared Hosting/VPS)
-1. Upload Laravel files to your server
-2. Configure web server (Apache/Nginx)
-3. Set up database and run migrations
-4. Configure environment variables
-5. Set proper file permissions
 
 ### Environment Variables
 ```env
